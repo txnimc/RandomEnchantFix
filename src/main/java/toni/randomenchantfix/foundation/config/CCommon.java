@@ -26,9 +26,9 @@ import net.neoforged.neoforge.common.ModConfigSpec.*;
 
 public class CCommon extends ConfigBase {
 
-    public final CValue<List<? extends String>, ConfigValue<List<? extends String>>> FILTERED_ENCHANTMENTS = new CValue<>(
+    public final CValue<? extends List<? extends String>, ConfigValue<List<? extends String>>> FILTERED_ENCHANTMENTS = new CValue<>(
         "FilteredEnchantments",
-        builder -> builder.define("FilteredEnchantments", List.of("nova_structures:shulker_boss", "nova_structures:shulker_miniboss")),
+        builder -> builder.define("FilteredEnchantments", new ArrayList<>(List.of("nova_structures:shulker_boss", "nova_structures:shulker_miniboss"))),
         "Add enchantment IDs to this list to prevent them from being randomly enchanted.");
 
 
