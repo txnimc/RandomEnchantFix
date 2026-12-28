@@ -1,4 +1,20 @@
-# TxniTemplate
-This is a Minecraft mod template set up with the [Blahaj Gradle Plugin](https://github.com/txnimc/blahaj) for automated multiversion dev. 
+# Random Enchant Fix
 
-You can [read the docs here](https://blahaj.txni.dev/).
+Keeps the enchantments named in its config out of randomly picked enchantments.
+
+Built with [RetroFuturaGradle](https://github.com/GTNewHorizons/RetroFuturaGradle). This branch has its own source;
+newer Minecraft versions live on the main branch.
+
+| Minecraft | Loader |
+|---|---|
+| 1.12.2 | Forge |
+
+## Building
+
+Needs JDK 25 for Gradle (other JDKs are downloaded as needed).
+
+```
+./gradlew build                          # jars into <version>/build/libs/
+./gradlew :1.12.2:runClient
+./gradlew :1.12.2:runClient -Pplaytest   # the automated in-game checks, results in <version>/run/playtest-client/
+```
