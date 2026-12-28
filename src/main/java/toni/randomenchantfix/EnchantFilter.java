@@ -5,9 +5,7 @@ import toni.randomenchantfix.config.AllConfigs;
 
 import java.util.ArrayList;
 import java.util.List;
-//? if <1.21 {
-/*import net.minecraft.core.registries.BuiltInRegistries;
-*///?}
+import net.minecraft.core.registries.BuiltInRegistries;
 
 /** Removes the enchantments named in the config from randomly picked enchantment lists. */
 public final class EnchantFilter {
@@ -32,13 +30,7 @@ public final class EnchantFilter {
     }
 
     private static String id(EnchantmentInstance instance) {
-        //? if >=26.1 {
-        return instance.enchantment().getRegisteredName();
-        //?} else if >=1.21 {
-        /*return instance.enchantment.getRegisteredName();
-        *///?} else {
-        /*var key = BuiltInRegistries.ENCHANTMENT.getKey(instance.enchantment);
+        var key = BuiltInRegistries.ENCHANTMENT.getKey(instance.enchantment);
         return key == null ? null : key.toString();
-        *///?}
     }
 }
