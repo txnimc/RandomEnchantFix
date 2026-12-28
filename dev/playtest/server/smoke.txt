@@ -12,4 +12,6 @@ logged server_started /Starting minecraft server version/
 cmd loot spawn 0 -60 0 loot minecraft:chests/end_city_treasure
 cmd loot spawn 0 -60 0 loot minecraft:chests/end_city_treasure
 cmd loot spawn 0 -60 0 loot minecraft:chests/end_city_treasure
+# from 1.17 on, entities in a chunk that was just loaded show up a moment later
+wait 5
 check loot_spawned execute if entity @e[type=minecraft:item]

@@ -1,6 +1,6 @@
 package toni.randomenchantfix.platform.forge;
 
-// Forge 1.20.1 (ModDevGradle Legacy). Later versions are NeoForge only.
+// Forge (javafml).
 //? forge {
 /*import toni.randomenchantfix.RandomEnchantFix;
 import toni.randomenchantfix.RandomEnchantFixClient;

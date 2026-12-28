@@ -1,0 +1,6 @@
+# An enchantment named in the config never comes up when loot or the enchanting table picks at random.
+wait 20
+java mod_loaded
+java platform
+java enchant_filter minecraft:sharpness
+java enchant_filter minecraft:looting

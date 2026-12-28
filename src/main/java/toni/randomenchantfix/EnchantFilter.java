@@ -1,11 +1,11 @@
 package toni.randomenchantfix;
 
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.enchantment.EnchantmentInstance;
 import toni.randomenchantfix.config.AllConfigs;
 
 import java.util.ArrayList;
 import java.util.List;
-import net.minecraft.core.registries.BuiltInRegistries;
 
 /** Removes the enchantments named in the config from randomly picked enchantment lists. */
 public final class EnchantFilter {
